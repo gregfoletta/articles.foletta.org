@@ -11,7 +11,7 @@ transformed parameters {
   simplex[6] theta = softmax(eta);
 }
 model {
-  sigma   ~ normal(0, 0.5);
+  sigma   ~ normal(0, 0.1);
   eta_raw ~ std_normal();
   roll    ~ categorical(theta);
 }
