@@ -1,6 +1,6 @@
 baseurl = "https://blog.foletta.net"
 title = "Greg Foletta - Bits and Blobs"
-copyright = "Copyright 2025 - Greg Foletta"
+copyright = "Copyright 2026 - Greg Foletta"
 canonifyurls = true
 theme = "hugo-kiera"
 
@@ -11,11 +11,14 @@ summaryLength = 30
 enableEmoji = true
 pygmentsCodeFences = true
 
-#disqusShortname = "myShortName"
-googleAnalytics = "G-KDKENVQGM8"
+#[services.disqus]
+#    shortname = "myShortName"
+
+[services.googleAnalytics]
+    id = "G-KDKENVQGM8"
 
 # Note: to disable a social network icon delete or comment out the corresponding line
-[author]
+[params.author]
     name = "Greg Foletta"
     github = "gregfoletta"
     #gitlab = "username"
@@ -30,11 +33,11 @@ googleAnalytics = "G-KDKENVQGM8"
     tagline = "A melange of networking, data science and programming."
     #description = "Kiera: A Hugo theme for creative and technical writing."
     #images = [""] #This is used for opengraph/twitter cards.
-    #customCSS = []  #Optional Customised CSS
+    customCSS = ["css/custom.css"]  #Optional Customised CSS
     #favicon = ""
     #utterancesRepo = "username/repository"
     #utterancesIssueTerm = "pathname"
-    homepageLength = 20
+    homepageLength = 10
     #commentAutoload = true  #This mean reader don't need click, disqus comment autoload
 
 # uncomment to enable the Tags link on the main toolbar
